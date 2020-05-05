@@ -10,7 +10,7 @@
 ###一、应用场景
 ##### 1.1、先上效果图
 
-![2020-05-03 01_00_28.gif](https://upload-images.jianshu.io/upload_images/2788235-f057d49c96baa63d.gif?imageMogr2/auto-orient/strip)
+![2020-05-03 01_00_28.gif](https://github.com/zhangchaojiong/VideoProgressView/blob/master/image/2788235-f057d49c96baa63d.gif)        
 >一个有创意的亮度动画，通过手势上下滑动控制手机屏幕亮度，动画从太阳（天亮了）变成月亮（夜黑了），非常漂亮屏幕亮度动画！
 
 
@@ -246,6 +246,6 @@
 
 彩蛋：到这基本就大功告成，虽然动画的细节非常多，但是我们还是把它给画出来了。给出了亮度的动画，这不还得要一个音量调节的动画？左边上下滑动调节亮度，右边上下滑动调节音量。（号称视频播放双动画）好的，这就给你献上，直接拿走不谢！
 
-![2020-05-05 00_03_40.gif](https://upload-images.jianshu.io/upload_images/2788235-f5c1427702b5c367.gif?imageMogr2/auto-orient/strip)
+![2020-05-05 18_09_07.gif](https://github.com/zhangchaojiong/VideoProgressView/blob/master/image/2788235-cd0a98eda6c1c711.gif)
 
 下面给出这个两个动画的开源代码，以及使用教程。[传送门](https://github.com/zhangchaojiong/VideoProgressView)。记得给个 `Star` (点个赞) 哦。
